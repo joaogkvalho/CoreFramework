@@ -16,7 +16,7 @@ Pod::Spec.new do |spec|
   #
 
   spec.name         = "CoreFramework"
-  spec.version      = "0.0.1"
+  spec.version      = "0.0.2"
   spec.summary      = "CoreFramework foi desenvolvido para atender ao app Reminder como core de design e de componentes a serem utilizados pela equipe ReminderTeam"
 
   # This description is used to generate tags and improve search results.
@@ -25,9 +25,10 @@ Pod::Spec.new do |spec|
   #   * Write the description between the DESC delimiters below.
   #   * Finally, don't worry about the indent, CocoaPods strips it!
   spec.description  = <<-DESC
+                        "Descricao para spec do projeto reminder bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla"
                    DESC
 
-  spec.homepage     = "http://EXAMPLE/CoreFramework"
+  spec.homepage     = "https://github.com/joaogkvalho/CoreFramework"
   # spec.screenshots  = "www.example.com/screenshots_1.gif", "www.example.com/screenshots_2.gif"
 
 
@@ -63,7 +64,9 @@ Pod::Spec.new do |spec|
   #  the deployment target. You can optionally include the target after the platform.
   #
 
-  # spec.platform     = :ios
+  spec.platform     = :ios, "12.0"
+  spec.ios.deployment_target = "12.0"
+  spec.swift_versions = ["5.0"]
   # spec.platform     = :ios, "5.0"
 
   #  When using multiple platforms
@@ -80,7 +83,7 @@ Pod::Spec.new do |spec|
   #  Supports git, hg, bzr, svn and HTTP.
   #
 
-  spec.source       = { :git => "http://EXAMPLE/CoreFramework.git", :tag => "#{spec.version}" }
+  spec.source       = { :git => "https://github.com/joaogkvalho/CoreFramework.git", :tag => "#{spec.version}" }
 
 
   # ――― Source Code ―――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――― #
