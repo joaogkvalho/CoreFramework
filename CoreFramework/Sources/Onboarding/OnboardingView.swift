@@ -81,7 +81,7 @@ public class OnboardingView: UIView {
         self.steps = steps
         self.currentStep = 0
         
-        view.addSubview(view)
+        view.addSubview(self)
         translatesAutoresizingMaskIntoConstraints = false
         
         NSLayoutConstraint.activate([
