@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <Group
+      location = "absolute:/Users/joaogkvalho/git/mobile/rocketseat/ExampleCore"
+      name = "ExampleCore">
+      <FileRef
+         location = "absolute:/Users/joaogkvalho/git/mobile/rocketseat/CoreFramework">
+      </FileRef>
+      <Group
+         location = "group:Products"
+         name = "Products">
+      </Group>
+      <FileRef
+         location = "group:ExampleCore.xcodeproj">
+      </FileRef>
+      <Group
+         location = "group:ExampleCore"
+         name = "ExampleCore">
+         <FileRef
+            location = "group:Assets.xcassets">
+         </FileRef>
+         <Group
+            location = "group:MenuView"
+            name = "MenuView">
+            <FileRef
+               location = "group:MenuView.swift">
+            </FileRef>
+            <FileRef
+               location = "group:MenuViewController.swift">
+            </FileRef>
+         </Group>
+         <Group
+            location = "group:Base.lproj"
+            name = "Base.lproj">
+         </Group>
+         <FileRef
+            location = "group:AppDelegate.swift">
+         </FileRef>
+         <FileRef
+            location = "group:Info.plist">
+         </FileRef>
+         <FileRef
+            location = "group:SceneDelegate.swift">
+         </FileRef>
+      </Group>
+      <Group
+         location = "group:Frameworks"
+         name = "Frameworks">
+      </Group>
+   </Group>
+</Workspace>
