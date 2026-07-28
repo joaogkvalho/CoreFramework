@@ -7,13 +7,12 @@
 
 import Foundation
 import UIKit
-import CoreFramework
 
 protocol CustomButtonDelegate: AnyObject {
     func buttonAction()
 }
 
-class CustomButton: UIButton {
+public final class CustomButton: UIButton {
     weak var delegate: CustomButtonDelegate?
     private var iconPosition: NSLayoutConstraint.Axis?
     private var customWitdh: CGFloat?
