@@ -27,7 +27,7 @@ public final class CustomButton: UIButton {
         )
     }
     
-    init(title: String, icon: UIImage, iconPosition: NSLayoutConstraint.Axis, backgroundColor: UIColor = Colors.primaryRedBase) {
+    public override init(title: String, icon: UIImage, iconPosition: NSLayoutConstraint.Axis, backgroundColor: UIColor = Colors.primaryRedBase) {
         super.init(frame: .zero)
         setupButton(
             title: title,
@@ -37,7 +37,7 @@ public final class CustomButton: UIButton {
         )
     }
     
-    init(title: String, width: CGFloat, backgroundColor: UIColor = Colors.primaryRedBase) {
+    public override init(title: String, width: CGFloat, backgroundColor: UIColor = Colors.primaryRedBase) {
         super.init(frame: .zero)
         setupButton(
             title: title,
