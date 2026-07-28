@@ -8,16 +8,16 @@
 import Foundation
 import UIKit
 
-protocol CustomButtonDelegate: AnyObject {
+public protocol CustomButtonDelegate: AnyObject {
     func buttonAction()
 }
 
 public final class CustomButton: UIButton {
-    weak var delegate: CustomButtonDelegate?
+    public weak var delegate: CustomButtonDelegate?
     private var iconPosition: NSLayoutConstraint.Axis?
     private var customWitdh: CGFloat?
     
-    public override init(title: String, backgroundColor: UIColor = Colors.primaryRedBase) {
+    public init(title: String, backgroundColor: UIColor = Colors.primaryRedBase) {
         super.init(frame: .zero)
         setupButton(
             title: title,
@@ -27,7 +27,7 @@ public final class CustomButton: UIButton {
         )
     }
     
-    public override init(title: String, icon: UIImage, iconPosition: NSLayoutConstraint.Axis, backgroundColor: UIColor = Colors.primaryRedBase) {
+    public init(title: String, icon: UIImage, iconPosition: NSLayoutConstraint.Axis, backgroundColor: UIColor = Colors.primaryRedBase) {
         super.init(frame: .zero)
         setupButton(
             title: title,
@@ -37,7 +37,7 @@ public final class CustomButton: UIButton {
         )
     }
     
-    public override init(title: String, width: CGFloat, backgroundColor: UIColor = Colors.primaryRedBase) {
+    public init(title: String, width: CGFloat, backgroundColor: UIColor = Colors.primaryRedBase) {
         super.init(frame: .zero)
         setupButton(
             title: title,
