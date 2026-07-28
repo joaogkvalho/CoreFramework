@@ -17,7 +17,7 @@ public final class CustomButton: UIButton {
     private var iconPosition: NSLayoutConstraint.Axis?
     private var customWitdh: CGFloat?
     
-    init(title: String, backgroundColor: UIColor = Colors.primaryRedBase) {
+    public override init(title: String, backgroundColor: UIColor = Colors.primaryRedBase) {
         super.init(frame: .zero)
         setupButton(
             title: title,
